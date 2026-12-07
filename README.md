@@ -12,12 +12,27 @@ echo -n 'bml5aWxlaAo=' | base64 -d | rev
 ```
 
 
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=235094" target="_blank" style="display: block" align="center">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=235094&image_size=auto&color_scheme=dark" width="771" height="auto">
-    <img alt="Dashboard stats of @yinheli" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=235094&image_size=auto&color_scheme=light" width="771" height="auto">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yinheli/yinheli/master/profile-summary-card-output/github_dark/3-stats.svg">
+    <img alt="GitHub stats: stars, commits, pull requests and issues" src="https://raw.githubusercontent.com/yinheli/yinheli/master/profile-summary-card-output/github/3-stats.svg" width="340">
   </picture>
-</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yinheli/yinheli/master/profile-summary-card-output/github_dark/4-productive-time.svg">
+    <img alt="Commits by hour of day" src="https://raw.githubusercontent.com/yinheli/yinheli/master/profile-summary-card-output/github/4-productive-time.svg" width="340">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yinheli/yinheli/master/profile-summary-card-output/github_dark/1-repos-per-language.svg">
+    <img alt="Top languages by repository" src="https://raw.githubusercontent.com/yinheli/yinheli/master/profile-summary-card-output/github/1-repos-per-language.svg" width="340">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yinheli/yinheli/master/profile-summary-card-output/github_dark/2-most-commit-language.svg">
+    <img alt="Top languages by commit" src="https://raw.githubusercontent.com/yinheli/yinheli/master/profile-summary-card-output/github/2-most-commit-language.svg" width="340">
+  </picture>
+</p>
 
 
 ![](https://komarev.com/ghpvc/?username=yinheli)
